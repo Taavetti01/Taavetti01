@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="340" viewBox="0 0 416 340" role="img" aria-label="taavetti changelog">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:14px;white-space:pre}
+.m{fill:#6e7781}.f{fill:#1f2328}
+.cur{fill:#9c8448;animation:b 1.2s ease-in-out infinite}
+@keyframes b{0%,40%{opacity:1}60%,90%{opacity:.08}100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.cur{animation:none}}
+</style>
+<text x="2" y="23.3" xml:space="preserve" textLength="159.6" lengthAdjust="spacing"><tspan class="f">hey, it&#39;s taavetti.</tspan></text>
+<text x="2" y="47.3" xml:space="preserve" textLength="294.0" lengthAdjust="spacing"><tspan class="f">i sell ideas. now i build them too.</tspan></text>
+<text x="2" y="95.3" xml:space="preserve" textLength="294.0" lengthAdjust="spacing"><tspan class="m">learning  </tspan><tspan class="f">python · javascript · git</tspan></text>
+<text x="2" y="119.3" xml:space="preserve" textLength="369.6" lengthAdjust="spacing"><tspan class="m">into      </tspan><tspan class="f">gaming culture · psychology · asia</tspan></text>
+<text x="2" y="167.3" xml:space="preserve" textLength="268.8" lengthAdjust="spacing"><tspan class="m">next  </tspan><tspan class="f">something big. full stack.</tspan></text>
+<text x="2" y="191.3" xml:space="preserve" textLength="294.0" lengthAdjust="spacing"><tspan class="m">v0.3  </tspan><tspan class="f">macos apps and a discord bot.</tspan></text>
+<text x="2" y="215.3" xml:space="preserve" textLength="394.8" lengthAdjust="spacing"><tspan class="m">      </tspan><tspan class="f">built with ai, learning to build without.</tspan></text>
+<text x="2" y="239.3" xml:space="preserve" textLength="310.8" lengthAdjust="spacing"><tspan class="m">v0.2  </tspan><tspan class="f">the odin project. first commits</tspan></text>
+<text x="2" y="263.3" xml:space="preserve" textLength="302.4" lengthAdjust="spacing"><tspan class="m">v0.1  </tspan><tspan class="f">marketing and brand management</tspan></text>
+<text x="2" y="311.3" xml:space="preserve" textLength="117.6" lengthAdjust="spacing"><tspan class="f">still in beta.</tspan></text>
+<rect class="cur" x="128.6" y="299.4" width="2" height="15.4" rx="1"/>
+</svg>
